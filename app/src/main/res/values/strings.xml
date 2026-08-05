@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Smart Wallet</string>
+    <string name="tagline">Your smart money manager</string>
+    <string name="login">Login</string>
+    <string name="register">Create Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="send_reset">Send Reset Link</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full name</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="income">Income</string>
+    <string name="expenses">Expenses</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="see_all">See All</string>
+    <string name="no_transactions">No transactions yet.\nTap + to add one.</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="amount">Amount (KES)</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="save">Save</string>
+</resources>
