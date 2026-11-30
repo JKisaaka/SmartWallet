@@ -1,6 +1,6 @@
 # Expense Tracker
 
-An Android app for recording daily expenses and seeing where your money goes. It can also read M-Pesa confirmation messages and turn them into expenses automatically. Built with Kotlin as a class project for [course name], [university].
+An Android app for recording daily expenses and seeing where your money goes. It can also read M-Pesa confirmation messages and turn them into expenses automatically. Built with Kotlin as a class project for Mobile Programming.
 
 ## Features
 
